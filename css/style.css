@@ -1056,3 +1056,54 @@ html:not(.js) .cmodal__close { display: none; }
   .lrow__text span { font-size: .98rem; }
 }
 @media (prefers-reduced-motion: reduce) { .lrow, .lrow__go { transition: none; } }
+
+/* ==========================================================
+   Agency + Tapp case pages (Dec 2026)
+   ========================================================== */
+.caps a { color: inherit; text-underline-offset: .2em; }
+.nums { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: clamp(40px, 7vh, 80px); }
+.nums li { border-top: 2px solid currentColor; padding-top: 16px; }
+.nums b { display: block; font: 900 clamp(3rem, 6vw, 6rem)/.9 var(--display); font-stretch: 58%; }
+.nums span { display: block; margin-top: .5em; font: 400 1.1rem/1.42 var(--text); max-width: 26ch; }
+
+.case-hero--tapp { background: #2B47C9; color: var(--chalk); }
+.tapp-hero__char { position: absolute; right: var(--gutter); top: calc(var(--nav-h) + 4vh); width: clamp(180px, 26vw, 420px); margin: 0; }
+.tapp-hero__char video { display: block; width: 100%; height: auto; border-radius: 28px; }
+.case-block--cream { background: #EEEAE6; color: var(--ink); }
+
+.poses { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; margin-top: clamp(40px, 7vh, 80px); }
+.poses img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; background: #fff; border-radius: 18px; }
+.loops { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; margin-top: 28px; max-width: 900px; }
+.loops figure { margin: 0; }
+.loops video { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 22px; background: #EEEAE6; }
+.loops figcaption, .people figcaption { margin-top: 10px; font: 600 .95rem/1.3 var(--display); font-stretch: 100%; opacity: .7; }
+
+.people { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; margin-top: clamp(40px, 7vh, 80px); }
+.people figure { margin: 0; background: #fff; border-radius: 24px; padding: 22px; color: var(--ink); }
+.people img { display: block; width: 120px; height: 120px; object-fit: cover; border-radius: 20px; }
+.people h3 { margin-top: 16px; font: 800 1.5rem/1.05 var(--display); font-stretch: 84%; }
+.people p { margin-top: .4em; font: 400 1.1rem/1.42 var(--text); }
+.chips { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+.chips li { padding: .55em 1.1em; border-radius: 99px; background: rgba(31,30,28,.08); font: 600 1rem/1 var(--display); font-stretch: 100%; }
+
+.ba { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; margin-top: clamp(40px, 7vh, 80px); }
+.ba figure { margin: 0; }
+.ba__pair { display: grid; grid-template-columns: 1fr 1.15fr; gap: 8px; align-items: end; }
+.ba img { display: block; width: 100%; height: auto; border-radius: 14px; }
+.ba figcaption { margin-top: 10px; font: 600 .95rem/1.3 var(--display); font-stretch: 100%; opacity: .75; }
+
+.bars { list-style: none; padding: 0; position: relative; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 12px; align-items: end; height: 260px; margin-top: clamp(40px, 7vh, 80px); border-bottom: 2px solid currentColor; }
+.bars li { position: relative; height: calc(var(--v) / 30 * 100%); background: #2B47C9; border-radius: 10px 10px 0 0; }
+.bars li span { position: absolute; top: -1.6em; left: 0; right: 0; text-align: center; font: 800 1.1rem/1 var(--display); font-stretch: 84%; }
+.bars::after { content: ""; position: absolute; left: 0; right: 0; bottom: 80%; height: 0; border-top: 2px dashed #E92010; }
+.bars-note { margin-top: 12px; font: 600 .95rem/1.3 var(--display); font-stretch: 100%; opacity: .7; }
+
+@media (max-width: 900px) {
+  .nums, .people, .ba, .loops { grid-template-columns: 1fr; max-width: 520px; }
+  .poses { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .tapp-hero__char { position: static; width: 200px; margin-bottom: 24px; order: -1; }
+  .bars { height: 200px; gap: 6px; }
+}
+.case-block--chalk .caps li, .case-block--cream .caps li, .case-block--concrete .caps li { border-top-color: var(--ink); }
+.case-block--chalk .caps p, .case-block--cream .caps p, .case-block--concrete .caps p { color: rgba(31,30,28,.78); }
+.case-hero--tapp h1 .line, .case-hero--agency h1 .line { padding-bottom: .26em; margin-bottom: -.1em; }
